@@ -10,7 +10,7 @@ Requirements for Active Directory test user data. To be used for generating a da
 ## Data Set
 
 - 300 Users
-- 50 Groups
+- 50 Group, Nested Groups
 - ? Organizational Units
 
 Format: ?
