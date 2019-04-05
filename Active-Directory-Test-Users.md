@@ -1,4 +1,4 @@
-#Active Directory Test Users
+# Active Directory Test Users
 
 Requirements for Active Directory test user data. To be used for generating a data-set of Active Directory users with a script.  
 
@@ -7,7 +7,7 @@ Requirements for Active Directory test user data. To be used for generating a da
 - What attributes need to be populated, groups, nested groups
 - Where we want to store location data
 
-##Data Set
+## Data Set
 
 - 300 Users
 - 50 Groups
@@ -15,7 +15,7 @@ Requirements for Active Directory test user data. To be used for generating a da
 
 Format: ?
 
-##Attributes
+## Attributes
 
 - Given Name
 - Sur Name
@@ -29,7 +29,7 @@ Format: ?
 - City 
 - ...
 
-##Resources 
+## Resources 
 
 https://auth0.com/docs/connector/test-dc
 https://helgeklein.com/blog/2015/02/creating-realistic-test-user-accounts-active-directory/
