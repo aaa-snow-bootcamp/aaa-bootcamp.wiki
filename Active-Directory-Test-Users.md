@@ -11,9 +11,7 @@ Requirements for Active Directory test user data. To be used for generating a da
 
 - 300 Users
 - 50 Group, Nested Groups
-- ? Organizational Units
-
-Format: ?
+- Organizational Units
 
 ## Attributes
 
