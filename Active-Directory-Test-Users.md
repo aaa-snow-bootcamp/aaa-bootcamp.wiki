@@ -29,7 +29,7 @@ Requirements for Active Directory test user data. To be used for generating a da
 
 ## Resources 
 
-https://auth0.com/docs/connector/test-dc
-https://helgeklein.com/blog/2015/02/creating-realistic-test-user-accounts-active-directory/
-https://www.petri.com/populate-active-directory-with-test-user-accounts
-https://github.com/cunninghamp/New-LabUsers.ps1
+- https://auth0.com/docs/connector/test-dc
+- https://helgeklein.com/blog/2015/02/creating-realistic-test-user-accounts-active-directory/
+- https://www.petri.com/populate-active-directory-with-test-user-accounts
+- https://github.com/cunninghamp/New-LabUsers.ps1
