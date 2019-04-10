@@ -25,7 +25,9 @@ Requirements for Active Directory test user data. To be used for generating a da
 - Office Phone
 - Country 
 - City 
-- ...
+- Zip
+- State
+- Street
 
 ## Resources 
 
