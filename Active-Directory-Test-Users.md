@@ -1,22 +1,17 @@
-# Active Directory Test Users
+# Active Directory Test Users - Lab Guide
 
-Requirements for Active Directory test user data. To be used for generating a data-set of Active Directory users with a script.  
+We Requirements for Active Directory test user data. To be used for generating a data-set of Active Directory users with a script.
 
-- What the data set needs to look like 
-- How many users 
-- What attributes need to be populated, groups, nested groups
-- Where we want to store location data
+## Overview
 
-## Data Set
+## Data Set Requirements
 
-- 300 Users
-- 50 Group, Nested Groups
-- Organizational Units
+100 Users and nested groups.
 
-## Attributes
+User attributes:
 
-- Given Name
-- Sur Name
+- First Name
+- Last Name
 - E-Mail
 - Account Name
 - Department
@@ -28,6 +23,16 @@ Requirements for Active Directory test user data. To be used for generating a da
 - Zip
 - State
 - Street
+
+## Generating user data
+
+We first use https://mockaroo.com/ to generate user data in Excel/CSV format. Here, make sure to enter the LDAP attribute names in the Field Name column.
+
+[Reference of LDAP attribiute names](https://www.manageengine.com/products/ad-manager/help/csv-import-management/active-directory-ldap-attributes.html)
+
+(Screenshot)
+
+
 
 ## Resources 
 
