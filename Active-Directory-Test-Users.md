@@ -1,8 +1,9 @@
 # Active Directory Test Users - Lab Guide
 
-We Requirements for Active Directory test user data. To be used for generating a data-set of Active Directory users with a script.
-
 ## Overview
+
+*Requirements:*
+- Access to Windows with Active Directory
 
 ## Data Set Requirements
 
@@ -34,9 +35,7 @@ We first use https://mockaroo.com/ to generate user data in Excel/CSV format. He
 
 ## Importing user data into Active Directory
 
-We will create a Microsoft PoweShell import script to load the user data from the generated file into Active Directory. 
-
- 
+Download and install this [free tool](https://www.solarwinds.com/free-tools/active-directory-admin-tools-bundle) to import your generated user data.
 
 ## Resources 
 
